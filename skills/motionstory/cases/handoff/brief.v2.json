@@ -1,0 +1,192 @@
+{
+  "title": "旧物交换日，怎么换？",
+  "goal": "让第一次参加社区旧物交换日的居民知道带什么、怎么登记和换取、没换完的东西去哪里。",
+  "duration_s": 180,
+  "style": "友好、清楚、生活化，像入口处的一块活动指引牌。",
+  "requirements": "只用活动说明；时间地点和规则必须与说明一致；不承诺现场一定有某件物品；不增加说明之外的收费或保管承诺。",
+  "direction": "按到场动线讲：先看哪些东西可以带来，再讲入口登记领券和现场交换，最后讲没换完的东西怎么处理。",
+  "sources": [
+    {
+      "id": "event-notes",
+      "path": "assets/notes.md"
+    }
+  ],
+  "beats": [
+    {
+      "purpose": "开场提问并给出时间地点",
+      "title": "旧物交换日，怎么换？",
+      "text": "周六 14:00 到 17:00，社区活动室，带一件还能用的东西来交换。",
+      "source_ids": [
+        "event-notes"
+      ],
+      "show_source": false,
+      "layout": "title",
+      "weight": 0.6
+    },
+    {
+      "purpose": "给出到场动线",
+      "title": "到场先记住这条动线",
+      "text": "带来闲置物品，到入口登记领券，再分区交换，最后决定没换完物品的去处。",
+      "source_ids": [
+        "event-notes"
+      ],
+      "show_source": true,
+      "layout": "evidence",
+      "weight": 1.0
+    },
+    {
+      "purpose": "说明可带来的物品总标准",
+      "title": "先看能带什么",
+      "text": "干净、完好、还能使用的闲置物品。",
+      "source_ids": [
+        "event-notes"
+      ],
+      "show_source": true,
+      "layout": "evidence",
+      "weight": 1.3
+    },
+    {
+      "purpose": "说明衣物的带来标准",
+      "title": "衣物请先洗净",
+      "text": "带来的衣物请先洗净。",
+      "source_ids": [
+        "event-notes"
+      ],
+      "show_source": true,
+      "layout": "evidence",
+      "weight": 1.0
+    },
+    {
+      "purpose": "说明书籍的带来标准",
+      "title": "书籍请无缺页",
+      "text": "带来的书籍请无缺页。",
+      "source_ids": [
+        "event-notes"
+      ],
+      "show_source": true,
+      "layout": "evidence",
+      "weight": 1.0
+    },
+    {
+      "purpose": "列出不收的物品",
+      "title": "这些不要带来",
+      "text": "食品、药品、破损电器、贴身衣物。",
+      "source_ids": [
+        "event-notes"
+      ],
+      "show_source": true,
+      "layout": "quote",
+      "weight": 1.3
+    },
+    {
+      "purpose": "说明到场先登记",
+      "title": "到场先在入口登记",
+      "text": "到场先在入口登记。",
+      "source_ids": [
+        "event-notes"
+      ],
+      "show_source": true,
+      "layout": "evidence",
+      "weight": 1.1
+    },
+    {
+      "purpose": "说明领取交换券",
+      "title": "登记后领等值交换券",
+      "text": "登记后领取等值交换券，用于现场交换。",
+      "source_ids": [
+        "event-notes"
+      ],
+      "show_source": true,
+      "layout": "evidence",
+      "weight": 1.0
+    },
+    {
+      "purpose": "说明交换券怎么记",
+      "title": "每件合格物品记 1 张券",
+      "text": "每件合格物品记 1 张券。",
+      "source_ids": [
+        "event-notes"
+      ],
+      "show_source": true,
+      "layout": "quote",
+      "weight": 1.2
+    },
+    {
+      "purpose": "说明带来的物品放到哪里",
+      "title": "先放到对应分区",
+      "text": "把带来的物品放到对应分区。",
+      "source_ids": [
+        "event-notes"
+      ],
+      "show_source": true,
+      "layout": "evidence",
+      "weight": 1.1
+    },
+    {
+      "purpose": "说明怎么换取物品",
+      "title": "再用券换走喜欢的物品",
+      "text": "用领到的券，换走你喜欢的物品。",
+      "source_ids": [
+        "event-notes"
+      ],
+      "show_source": true,
+      "layout": "quote",
+      "weight": 1.3
+    },
+    {
+      "purpose": "提醒交换券当天有效",
+      "title": "券只在当天有效",
+      "text": "交换券只在当天有效，请记得当天使用。",
+      "source_ids": [
+        "event-notes"
+      ],
+      "show_source": true,
+      "layout": "quote",
+      "weight": 1.2
+    },
+    {
+      "purpose": "说明哪些算没换完的物品",
+      "title": "哪些算没换完的物品？",
+      "text": "活动结束仍未被换走的物品。",
+      "source_ids": [
+        "event-notes"
+      ],
+      "show_source": true,
+      "layout": "evidence",
+      "weight": 1.0
+    },
+    {
+      "purpose": "说明主人可以决定带回",
+      "title": "选择一：主人带回",
+      "text": "主人可以决定把未被换走的物品带回。",
+      "source_ids": [
+        "event-notes"
+      ],
+      "show_source": true,
+      "layout": "evidence",
+      "weight": 1.1
+    },
+    {
+      "purpose": "说明也可以放共享架",
+      "title": "选择二：放入共享架",
+      "text": "主人也可以同意把物品放入社区共享架。",
+      "source_ids": [
+        "event-notes"
+      ],
+      "show_source": true,
+      "layout": "evidence",
+      "weight": 1.1
+    },
+    {
+      "purpose": "收束并复述时间地点",
+      "title": "把还能用的东西交给下一个人",
+      "text": "周六 14:00 到 17:00，社区活动室见。",
+      "source_ids": [
+        "event-notes"
+      ],
+      "show_source": false,
+      "layout": "closing",
+      "weight": 0.6
+    }
+  ]
+}

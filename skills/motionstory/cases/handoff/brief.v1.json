@@ -1,0 +1,60 @@
+{
+  "title": "旧物交换日，怎么换？",
+  "goal": "让第一次参加社区旧物交换日的居民知道带什么、怎么登记和换取、没换完的东西去哪里。",
+  "duration_s": 20,
+  "style": "友好、清楚、生活化，像入口处的一块活动指引牌。",
+  "requirements": "只用活动说明；时间地点和规则必须与说明一致；不承诺现场一定有某件物品；不增加说明之外的收费或保管承诺。",
+  "direction": "按到场动线讲：先看哪些东西可以带来，再讲入口登记领券和现场交换，最后讲没换完的东西怎么处理。",
+  "sources": [
+    {
+      "id": "event-notes",
+      "path": "assets/notes.md"
+    }
+  ],
+  "beats": [
+    {
+      "purpose": "开场提问",
+      "title": "旧物交换日，怎么换？",
+      "text": "周六下午，带一件还能用的东西来。",
+      "source_ids": [
+        "event-notes"
+      ],
+      "show_source": false,
+      "layout": "title",
+      "weight": 1.0
+    },
+    {
+      "purpose": "说明可带与不收",
+      "title": "先看能带什么",
+      "text": "干净完好的闲置物品可以带来；食品、药品、破损电器和贴身衣物不收。",
+      "source_ids": [
+        "event-notes"
+      ],
+      "show_source": true,
+      "layout": "evidence",
+      "weight": 1.6
+    },
+    {
+      "purpose": "说明登记与交换",
+      "title": "登记，领券，再交换",
+      "text": "入口登记领等值交换券，每件合格物品记 1 张券，当天用券换走喜欢的物品。",
+      "source_ids": [
+        "event-notes"
+      ],
+      "show_source": true,
+      "layout": "quote",
+      "weight": 1.8
+    },
+    {
+      "purpose": "收束剩余物品去处",
+      "title": "没换完，也有去处",
+      "text": "剩余物品由主人决定带回，或同意放进社区共享架。",
+      "source_ids": [
+        "event-notes"
+      ],
+      "show_source": true,
+      "layout": "closing",
+      "weight": 1.4
+    }
+  ]
+}

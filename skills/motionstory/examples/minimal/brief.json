@@ -1,0 +1,66 @@
+{
+  "title": "手冲咖啡的三段节奏",
+  "goal": "让第一次做手冲的人记住闷蒸、两段注水和等滴完的先后顺序。",
+  "duration_s": 20,
+  "style": "安静的纸感手记风格，米色底，深色短句，节奏舒缓。",
+  "requirements": "时长 20 秒；只使用本笔记和自制说明图；开头用问句；不补充笔记之外的数据。",
+  "direction": "从开场问题进入，先引用闷蒸一句，再看三段说明图，最后用笔记里的记忆句收束。",
+  "sources": [
+    {
+      "id": "notes",
+      "path": "assets/notes.md"
+    },
+    {
+      "id": "card",
+      "path": "assets/three-stage-card.png"
+    }
+  ],
+  "beats": [
+    {
+      "purpose": "开场提问",
+      "title": "一杯手冲，分三段",
+      "text": "同一杯咖啡，为什么要分三次等？",
+      "source_ids": [
+        "notes"
+      ],
+      "show_source": false,
+      "layout": "title",
+      "weight": 1.0
+    },
+    {
+      "purpose": "引用笔记",
+      "title": "先闷蒸",
+      "text": "第一道热水浸湿咖啡粉，等约 30 秒。",
+      "source_ids": [
+        "notes"
+      ],
+      "show_source": true,
+      "layout": "quote",
+      "weight": 1.2
+    },
+    {
+      "purpose": "图示三段节奏",
+      "title": "再看后两段",
+      "text": "水位回落后再注第二段，停止注水后等咖啡液自然滴完。",
+      "source_ids": [
+        "notes",
+        "card"
+      ],
+      "show_source": true,
+      "layout": "image",
+      "image": "assets/three-stage-card.png",
+      "weight": 1.6
+    },
+    {
+      "purpose": "收束记忆句",
+      "title": "记住这个顺序",
+      "text": "先闷蒸，再分两段注水，最后等滴完。",
+      "source_ids": [
+        "notes"
+      ],
+      "show_source": false,
+      "layout": "closing",
+      "weight": 1.2
+    }
+  ]
+}
